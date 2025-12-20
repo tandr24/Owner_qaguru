@@ -14,10 +14,6 @@ public class TestBase {
             WebConfig.class, System.getProperties()
     );
 
-    public static WebConfig config() {
-        return config;
-    }
-
     @BeforeAll
     static void setupConfiguration() {
         Configuration.browser = config.browser();
